@@ -419,8 +419,8 @@
 
       case "experience":
         appendLine(
-          "[Current]      BackEnd Developer @ Deka (Entekhab Group) — DekaSeir Platform\n" +
-            "  • ASP.NET 10 microservices with Ocelot Gateway, Clean Architecture & CQRS\n" +
+          "[Aug 2026–Now] BackEnd Developer @ Deka (Entekhab Group) — DekaSeir Platform\n" +
+            "  • 8 ASP.NET 10 microservices fronted by 4 Ocelot API Gateways (Clean Arch & CQRS)\n" +
             "  • gRPC inter-service communication, Kafka event streaming & Redis caching\n" +
             "  • Maintaining code/DBs & collaborating with DevOps & Identity Service teams\n\n" +
             "[2022–2026]    BackEnd Developer @ MrBilit (Isfahan)\n" +
@@ -462,7 +462,7 @@
             "Data/Msg:  Kafka, Redis, SQL Server, PostgreSQL, RabbitMQ (Quorum Queues), MassTransit\n" +
             "DevOps:    Docker, Docker Compose, Git, Keycloak (OIDC/JWT), OpenTelemetry\n" +
             "Systems:   Python, WPF, Java (Spring Boot), Laravel\n" +
-            "Interests: AI/LLM Integration (Ollama, OpenClaw), Open Source, Workflow Automation",
+            "Interests: AI/LLM Integration (Ollama), Open Source, Workflow Automation",
           "output",
           logsEl
         );
@@ -470,7 +470,7 @@
 
       case "projects":
         appendLine(
-          "1. DekaSeir                ASP.NET 10 microservices, Ocelot, gRPC, Kafka, Redis, CQRS (Deka / Entekhab)\n" +
+          "1. DekaSeir                8 ASP.NET 10 services, 4 Ocelot gateways, gRPC, Kafka, Redis, CQRS (Deka)\n" +
             "2. ModularMonolith         ASP.NET Core (.NET 10), Clean Arch, DDD, MediatR, MassTransit\n" +
             "3. Hafez                   2-year large-scale WPF system, hardware control & mobile remote\n" +
             "4. Social Platform         Clean Architecture, Spring Boot, React, GraphQL, JWT, Docker\n" +
