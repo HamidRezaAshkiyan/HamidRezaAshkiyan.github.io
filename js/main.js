@@ -461,7 +461,7 @@
           "Backend:   ASP.NET 10 / .NET, C#, Ocelot Gateway, gRPC, Clean Arch, CQRS, DDD, MediatR, Hangfire\n" +
             "Data/Msg:  Kafka, Redis, SQL Server, PostgreSQL, RabbitMQ (Quorum Queues), MassTransit\n" +
             "DevOps:    Docker, Docker Compose, Git, Keycloak (OIDC/JWT), OpenTelemetry\n" +
-            "Systems:   Rust, Swift, Python, WPF, Java (Spring Boot), Laravel\n" +
+            "Systems:   Python, WPF, Java (Spring Boot), Laravel\n" +
             "Interests: AI/LLM Integration (Ollama, OpenClaw), Open Source, Workflow Automation",
           "output",
           logsEl
